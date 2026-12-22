@@ -12,5 +12,5 @@ total_people = int(input("How many people to split the bill?"))
 
 tip = total_bill * tip_percentage / 100
 total_bill_with_tip = total_bill + tip
-each_person_should_pay = total_bill_with_tip / total_people     
+each_person_should_pay = round(total_bill_with_tip / total_people, 2)     
 print(f"Each person should pay: ${each_person_should_pay:.2f}")
